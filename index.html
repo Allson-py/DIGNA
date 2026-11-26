@@ -3,146 +3,433 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="DIGNA - Redonner dignité et espoir aux personnes en situation de mendicité.">
-  <title>DIGNA | Dignité et Espoir</title>
+  <meta name="description" content="DIGNA - Association d'action sociale au Bénin. Redonner dignité et espoir aux personnes en situation de mendicité.">
+  <title>DIGNA | Redonner dignité et espoir</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
     <nav class="nav container">
-      <a class="brand" href="#accueil" aria-label="DIGNA accueil">DIGNA</a>
-      <div class="nav-links">
-        <a href="#mission">Mission</a>
-        <a href="#actions">Actions</a>
-        <a href="#temoignage">Témoignage</a>
-        <a href="#contact">Contact</a>
-        <a class="btn btn-small" href="tel:0143854228">Faire un don</a>
+      <a class="brand" href="#accueil" aria-label="DIGNA accueil">
+        <span class="brand-mark">D</span>
+        <span class="brand-name">DIGNA</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#mission" class="nav-link">Notre Mission</a>
+        <a href="#actions" class="nav-link">Nos Actions</a>
+        <a href="#temoignages" class="nav-link">Témoignages</a>
+        <a href="#transparence" class="nav-link">Transparence</a>
+        <div class="nav-actions">
+          <a href="#engagement" class="btn btn-ghost" data-tab="benevole">Devenir bénévole</a>
+          <button class="btn btn-accent" data-open-donation>Faire un don</button>
+        </div>
       </div>
     </nav>
   </header>
 
-  <main id="accueil">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Action sociale</p>
-          <h1>Redonner <span>dignité</span> et <span>espoir</span>.</h1>
-          <p class="lead">DIGNA accompagne les personnes en situation de mendicité avec respect, écoute et actions concrètes pour reconstruire un avenir.</p>
-          <div class="hero-actions">
-            <a class="btn" href="tel:0143854228">Faire un don au 01 43 85 42 28</a>
-            <a class="btn btn-outline" href="#actions">Découvrir nos actions</a>
-          </div>
-          <p class="hero-note">Chaque geste compte. Votre soutien peut changer une vie.</p>
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=1600&q=80" alt="" class="hero-img" loading="eager">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Association d'action sociale • Bénin</p>
+        <h1 class="reveal">Chaque regard compte.<br><span>Redonnons ensemble dignité et espoir.</span></h1>
+        <p class="hero-lead reveal">Au Bénin, nous accompagnons les personnes en situation de mendicité vers la réinsertion sociale et professionnelle : écoute, soins, hébergement et apprentissage de métiers.</p>
+        <div class="hero-cta reveal">
+          <button class="btn btn-accent btn-lg" data-open-donation>Faire un don maintenant</button>
+          <a href="#actions" class="btn btn-light btn-lg">Découvrir nos actions</a>
         </div>
-        <div class="hero-card" aria-hidden="true">
-          <div class="hero-card-inner">
-            <p class="hero-card-label">Notre conviction</p>
-            <p class="hero-card-quote">"Personne ne devrait être défini par la rue. Derrière chaque main tendue, il y a une histoire, une dignité, un avenir possible."</p>
-            <div class="hero-stats">
-              <div><strong>Écoute</strong><span>Avec humanité</span></div>
-              <div><strong>Action</strong><span>Sur le terrain</span></div>
-              <div><strong>Espoir</strong><span>Pour demain</span></div>
+        <div class="hero-trust reveal">
+          <div class="trust-item"><strong>100%</strong><span>Humain</span></div>
+          <div class="trust-item"><strong>Local</strong><span>Ancré au Bénin</span></div>
+          <div class="trust-item"><strong>Transparent</strong><span>Impact concret</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="section" id="mission">
+      <div class="container mission-grid">
+        <div class="mission-media reveal">
+          <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=900&q=80" alt="Mains tendues symbolisant l'entraide et la solidarité" loading="lazy">
+          <div class="mission-badge">
+            <strong>Dignité</strong>
+            <span>avant tout</span>
+          </div>
+        </div>
+        <div class="mission-text reveal">
+          <p class="eyebrow">Notre Mission</p>
+          <h2>Voir la personne, pas la situation.</h2>
+          <p>La mendicité n'est pas une fatalité. Derrière chaque personne se trouve une histoire, des compétences et un avenir possible. DIGNA agit avec respect et proximité pour créer les conditions d'une reconstruction durable.</p>
+          <p>Notre approche repose sur l'humain : établir la confiance, répondre aux besoins essentiels, puis accompagner chaque personne vers l'autonomie et la réinsertion.</p>
+          <div class="mission-values">
+            <div class="value"><span class="value-icon">◆</span><div><strong>Écoute</strong><p>Un premier lien humain, sans jugement.</p></div></div>
+            <div class="value"><span class="value-icon">◆</span><div><strong>Protection</strong><p>Soins, abri et sécurité au quotidien.</p></div></div>
+            <div class="value"><span class="value-icon">◆</span><div><strong>Autonomie</strong><p>Formation et insertion économique durable.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulateur d'impact -->
+    <section class="section section-soft" id="simulateur">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Simulateur d'impact</p>
+          <h2>Votre don change des vies, concrètement.</h2>
+          <p>Choisissez un montant pour découvrir l'impact réel de votre soutien au Bénin.</p>
+        </div>
+        <div class="simulator reveal">
+          <div class="simulator-controls">
+            <p class="sim-label">Choisir un montant</p>
+            <div class="amount-grid" id="amount-grid">
+              <button class="amount-btn" data-amount="2000">2 000 <small>FCFA</small></button>
+              <button class="amount-btn active" data-amount="5000">5 000 <small>FCFA</small></button>
+              <button class="amount-btn" data-amount="15000">15 000 <small>FCFA</small></button>
+              <button class="amount-btn" data-amount="50000">50 000 <small>FCFA</small></button>
+            </div>
+            <div class="custom-amount">
+              <label for="custom-amount-input">Montant libre (FCFA)</label>
+              <div class="custom-input-wrap">
+                <input type="number" id="custom-amount-input" min="500" step="500" placeholder="Ex: 10 000" inputmode="numeric">
+                <span>FCFA</span>
+              </div>
+            </div>
+            <button class="btn btn-accent btn-block" id="sim-donate-btn" data-open-donation>Valider ce don via Mobile Money</button>
+          </div>
+          <div class="impact-card" id="impact-card">
+            <p class="impact-label">Impact de votre don</p>
+            <div class="impact-amount" id="impact-amount">5 000 FCFA</div>
+            <p class="impact-text" id="impact-text">Un kit d'hygiène complet, un repas chaud et une première consultation d'écoute pour une personne accompagnée.</p>
+            <ul class="impact-list" id="impact-list">
+              <li>Kit d'hygiène essentiel</li>
+              <li>Repas chaud et nutritif</li>
+              <li>Première écoute sociale</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Parcours d'accompagnement -->
+    <section class="section" id="actions">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Notre Parcours d'Accompagnement</p>
+          <h2>Un chemin humain, étape par étape.</h2>
+          <p>De la première rencontre à l'autonomie, nous marchons aux côtés de chaque personne.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-step reveal">
+            <div class="step-marker"><span>1</span></div>
+            <div class="step-content">
+              <h3>Aller vers</h3>
+              <p>Maraudes de proximité et création du premier lien humain. Nous allons à la rencontre, avec respect et constance, là où les personnes se trouvent.</p>
+            </div>
+          </div>
+          <div class="timeline-step reveal">
+            <div class="step-marker"><span>2</span></div>
+            <div class="step-content">
+              <h3>Soigner & Protéger</h3>
+              <p>Accès aux soins de base, kits d'hygiène et mise à l'abri. Répondre à l'urgence pour restaurer la sécurité et la dignité.</p>
+            </div>
+          </div>
+          <div class="timeline-step reveal">
+            <div class="step-marker"><span>3</span></div>
+            <div class="step-content">
+              <h3>Accompagner</h3>
+              <p>Écoute psychologique, suivi social et rétablissement des pièces d'identité. Reconstruire les bases d'une existence reconnue.</p>
+            </div>
+          </div>
+          <div class="timeline-step reveal">
+            <div class="step-marker"><span>4</span></div>
+            <div class="step-content">
+              <h3>Autonomiser</h3>
+              <p>Formation professionnelle, apprentissage de métiers et insertion économique durable. Ouvrir la voie à un avenir indépendant.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="mission" class="section">
-      <div class="container two-col">
-        <div>
-          <p class="eyebrow">Notre mission</p>
-          <h2>Voir la personne avant la précarité.</h2>
-        </div>
-        <div>
-          <p>La mendicité n'est pas une identité, c'est une situation. Chez DIGNA, nous agissons pour restaurer la dignité des personnes vulnérables en leur offrant un accompagnement humain, des ressources essentielles et des perspectives concrètes.</p>
-          <p>Nous croyons qu'un regard bienveillant, un soutien adapté et une communauté engagée peuvent ouvrir la voie à la réinsertion et à l'espoir.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="actions" class="section section-alt">
+    <!-- Témoignages -->
+    <section class="section section-soft" id="temoignages">
       <div class="container">
-        <p class="eyebrow">Nos actions</p>
-        <h2>Des gestes concrets, un impact réel.</h2>
-        <div class="cards">
-          <article class="card">
-            <div class="card-icon">01</div>
-            <h3>Écoute & orientation</h3>
-            <p>Aller à la rencontre, écouter sans jugement et orienter vers les ressources adaptées à chaque situation.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">02</div>
-            <h3>Aide essentielle</h3>
-            <p>Apporter un soutien immédiat : nourriture, hygiène, vêtements et besoins de première nécessité.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">03</div>
-            <h3>Réinsertion</h3>
-            <p>Accompagner vers l'autonomie par l'accès à la formation, à l'emploi et à un réseau de solidarité.</p>
-          </article>
+        <div class="section-head center reveal">
+          <p class="eyebrow">Histoires de vie</p>
+          <h2>Des parcours qui redonnent espoir.</h2>
+          <p>Des personnes accompagnées qui reconstruisent leur vie avec dignité.</p>
         </div>
-      </div>
-    </section>
-
-    <section id="temoignage" class="section">
-      <div class="container testimonial">
-        <p class="eyebrow">Témoignage</p>
-        <blockquote>
-          "On m'a regardé comme un être humain, pas comme un problème. Ce jour-là, j'ai retrouvé la force de croire en demain."
-        </blockquote>
-        <p class="testimonial-author">— Bénéficiaire accompagné par DIGNA</p>
-      </div>
-    </section>
-
-    <section id="soutenir" class="section section-donate">
-      <div class="container donate-box">
-        <div>
-          <p class="eyebrow">Soutenir DIGNA</p>
-          <h2>Votre don redonne de l'espoir.</h2>
-          <p>Pour faire un don et soutenir notre action sociale, contactez-nous directement par téléphone. Chaque contribution aide à redonner dignité et accompagnement aux personnes dans le besoin.</p>
-        </div>
-        <div class="donate-action">
-          <a class="btn btn-large" href="tel:0143854228">Appeler pour donner</a>
-          <p class="donate-number">01 43 85 42 28</p>
-          <p class="donate-sub">Appel pour don / soutien</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-alt">
-      <div class="container two-col contact-grid">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Agissons ensemble.</h2>
-          <p>Vous souhaitez faire un don, devenir bénévole ou en savoir plus sur DIGNA ? Nous sommes à votre écoute.</p>
-        </div>
-        <div class="contact-card">
-          <div class="contact-row">
-            <span class="contact-label">Téléphone / Don</span>
-            <a href="tel:0143854228">01 43 85 42 28</a>
+        <div class="carousel reveal" aria-roledescription="carousel">
+          <div class="carousel-track" id="carousel-track">
+            <article class="story-card">
+              <img src="https://images.unsplash.com/photo-1507152832244-10d45c7eda57?auto=format&fit=crop&w=700&q=80" alt="Portrait souriant" loading="lazy">
+              <div class="story-body">
+                <p class="story-quote">"Grâce à DIGNA, j'ai appris la couture. Aujourd'hui, j'ai mon petit atelier et je peux subvenir à mes besoins."</p>
+                <p class="story-name">Aïcha</p>
+                <p class="story-meta">Ancienne bénéficiaire • Cotonou</p>
+                <button class="btn-link" data-story="aicha">Lire son parcours →</button>
+              </div>
+            </article>
+            <article class="story-card">
+              <img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&w=700&q=80" alt="Portrait souriant" loading="lazy">
+              <div class="story-body">
+                <p class="story-quote">"On m'a écouté sans me juger. J'ai retrouvé mes papiers et une formation en menuiserie. Je me sens utile."</p>
+                <p class="story-name">Kossi</p>
+                <p class="story-meta">En parcours d'insertion • Porto-Novo</p>
+                <button class="btn-link" data-story="kossi">Lire son parcours →</button>
+              </div>
+            </article>
+            <article class="story-card">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=80" alt="Portrait souriant" loading="lazy">
+              <div class="story-body">
+                <p class="story-quote">"L'équipe m'a aidée à me soigner et à trouver un hébergement. Aujourd'hui, je vends des produits au marché."</p>
+                <p class="story-name">Mariam</p>
+                <p class="story-meta">Autonome • Parakou</p>
+                <button class="btn-link" data-story="mariam">Lire son parcours →</button>
+              </div>
+            </article>
           </div>
-          <div class="contact-row">
-            <span class="contact-label">Email</span>
-            <a href="mailto:contact@digna.org">contact@digna.org</a>
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="carousel-prev" aria-label="Témoignage précédent">&#8592;</button>
+            <div class="carousel-dots" id="carousel-dots"></div>
+            <button class="carousel-btn" id="carousel-next" aria-label="Témoignage suivant">&#8594;</button>
           </div>
-          <div class="contact-row">
-            <span class="contact-label">Engagement</span>
-            <span>Dignité • Écoute • Solidarité</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparence -->
+    <section class="section" id="transparence">
+      <div class="container transparency-grid">
+        <div class="reveal">
+          <p class="eyebrow">Transparence</p>
+          <h2>Chaque don est utilisé avec responsabilité.</h2>
+          <p>Nous croyons que la confiance se construit par la clarté. Votre soutien finance directement des actions de terrain au Bénin, au service des personnes les plus vulnérables.</p>
+          <div class="transparency-points">
+            <div class="t-point"><strong>Actions terrain</strong><span>Maraudes, kits d'hygiène, repas, soins de base et accompagnement social.</span></div>
+            <div class="t-point"><strong>Réinsertion</strong><span>Formation professionnelle, apprentissage de métiers et aide à l'autonomie.</span></div>
+            <div class="t-point"><strong>Proximité locale</strong><span>Une équipe engagée au Bénin, proche des réalités et des besoins du terrain.</span></div>
+          </div>
+        </div>
+        <div class="transparency-card reveal">
+          <h3>Votre don en action</h3>
+          <div class="t-bar"><div class="t-bar-label"><span>Accompagnement & terrain</span><span>60%</span></div><div class="t-bar-track"><div class="t-bar-fill" style="--w:60%"></div></div></div>
+          <div class="t-bar"><div class="t-bar-label"><span>Formation & insertion</span><span>25%</span></div><div class="t-bar-track"><div class="t-bar-fill" style="--w:25%"></div></div></div>
+          <div class="t-bar"><div class="t-bar-label"><span>Fonctionnement</span><span>15%</span></div><div class="t-bar-track"><div class="t-bar-fill" style="--w:15%"></div></div></div>
+          <p class="t-note">Répartition indicative — orientée vers l'impact direct.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Engagement & Signalement -->
+    <section class="section section-soft" id="engagement">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">S'engager avec nous</p>
+          <h2>Agir, c'est déjà redonner de l'espoir.</h2>
+          <p>Devenez bénévole ou signalez une personne vulnérable pour orienter nos équipes.</p>
+        </div>
+        <div class="tabs reveal">
+          <div class="tab-buttons" role="tablist">
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-benevole" data-tab-target="benevole" id="tab-btn-benevole">Devenir bénévole</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-signalement" data-tab-target="signalement" id="tab-btn-signalement">Signaler une personne vulnérable</button>
+          </div>
+          <div class="tab-panel active" role="tabpanel" id="tab-benevole" aria-labelledby="tab-btn-benevole">
+            <form class="form" id="volunteer-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="v-name">Nom complet</label>
+                  <input type="text" id="v-name" name="name" required autocomplete="name" placeholder="Votre nom">
+                </div>
+                <div class="field">
+                  <label for="v-phone">Téléphone WhatsApp</label>
+                  <input type="tel" id="v-phone" name="phone" required autocomplete="tel" placeholder="Ex: 01 XX XX XX XX">
+                </div>
+              </div>
+              <div class="field">
+                <label for="v-availability">Disponibilité</label>
+                <select id="v-availability" name="availability" required>
+                  <option value="">Sélectionnez votre disponibilité</option>
+                  <option>Week-ends</option>
+                  <option>En semaine (matin)</option>
+                  <option>En semaine (soir)</option>
+                  <option>Quelques heures par mois</option>
+                  <option>Ponctuellement lors des maraudes</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="v-message">Message (optionnel)</label>
+                <textarea id="v-message" name="message" rows="3" placeholder="Comment souhaitez-vous contribuer ?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-accent">Envoyer ma candidature</button>
+              <p class="form-feedback" id="volunteer-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="tab-signalement" aria-labelledby="tab-btn-signalement" hidden>
+            <form class="form" id="report-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="r-location">Quartier / Carrefour</label>
+                  <input type="text" id="r-location" name="location" required placeholder="Ex: Carrefour Godomey, Cotonou">
+                </div>
+                <div class="field">
+                  <label for="r-phone">Votre téléphone (optionnel)</label>
+                  <input type="tel" id="r-phone" name="phone" autocomplete="tel" placeholder="Pour un suivi si besoin">
+                </div>
+              </div>
+              <div class="field">
+                <label for="r-details">Description de la situation</label>
+                <textarea id="r-details" name="details" rows="4" required placeholder="Décrivez la situation, le nombre de personnes, l'urgence..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-accent">Envoyer le signalement</button>
+              <p class="form-feedback" id="report-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Don -->
+    <section class="section donate-cta">
+      <div class="container donate-cta-inner reveal">
+        <div>
+          <p class="eyebrow">Faire un don</p>
+          <h2>Un geste simple, un impact immense.</h2>
+          <p>Soutenez DIGNA par Mobile Money ou carte bancaire. Votre don aide directement les personnes en situation de mendicité au Bénin.</p>
+        </div>
+        <div class="donate-cta-actions">
+          <button class="btn btn-accent btn-lg" data-open-donation>Faire un don maintenant</button>
+          <div class="donate-cta-number">
+            <span>Ou transfert direct au</span>
+            <strong>01 43 85 42 28</strong>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p><strong>DIGNA</strong> — Redonner dignité et espoir.</p>
-      <p>© 2026 DIGNA. Action sociale.</p>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#accueil"><span class="brand-mark">D</span><span class="brand-name">DIGNA</span></a>
+        <p>Redonner dignité et espoir aux personnes en situation de mendicité au Bénin.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/2290143854228" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-link">WhatsApp</a>
+          <a href="#" aria-label="Facebook" class="social-link">Facebook</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="#mission">Notre Mission</a>
+        <a href="#actions">Nos Actions</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#transparence">Transparence</a>
+      </div>
+      <div class="footer-col">
+        <h4>S'engager</h4>
+        <button class="footer-link" data-open-donation>Faire un don</button>
+        <a href="#engagement" data-tab="benevole">Devenir bénévole</a>
+        <a href="#engagement" data-tab="signalement">Signaler une personne</a>
+      </div>
+      <div class="footer-col">
+        <h4>Don Mobile Money</h4>
+        <p class="footer-momo">01 43 85 42 28</p>
+        <p class="footer-small">MTN MoMo • Moov Money • Celtiis Cash</p>
+        <a href="https://wa.me/2290143854228?text=Bonjour%20DIGNA%2C%20je%20souhaite%20avoir%20des%20informations." target="_blank" rel="noopener noreferrer" class="footer-whatsapp">Nous écrire sur WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 DIGNA — Association d'action sociale au Bénin. Tous droits réservés.</p>
+      <p>Transparence financière • Dignité • Espoir</p>
     </div>
   </footer>
+  <!-- Donation Modal -->
+  <div class="modal" id="donation-modal" role="dialog" aria-modal="true" aria-labelledby="donation-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" data-close-modal aria-label="Fermer">&times;</button>
+      <p class="eyebrow">Soutenir DIGNA</p>
+      <h2 id="donation-title">Faire un don</h2>
+      <p class="modal-lead">Votre générosité permet d'accompagner les personnes en situation de mendicité au Bénin.</p>
+
+      <div class="donation-amount-display">
+        <span>Montant sélectionné</span>
+        <strong id="modal-amount-display">5 000 FCFA</strong>
+      </div>
+
+      <div class="modal-section">
+        <p class="modal-label">Numéro de réception officiel</p>
+        <div class="momo-number-row">
+          <span class="momo-number" id="momo-number">01 43 85 42 28</span>
+          <button class="btn btn-ghost btn-sm" id="copy-number-btn">Copier le numéro</button>
+        </div>
+        <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+      </div>
+
+      <div class="modal-section">
+        <p class="modal-label">Choisir un opérateur / moyen de paiement</p>
+        <div class="operator-grid" id="operator-grid">
+          <button class="operator-btn active" data-operator="mtn">
+            <span class="op-badge op-mtn">MTN</span>
+            <span>MTN MoMo</span>
+          </button>
+          <button class="operator-btn" data-operator="moov">
+            <span class="op-badge op-moov">Moov</span>
+            <span>Moov Money</span>
+          </button>
+          <button class="operator-btn" data-operator="celtiis">
+            <span class="op-badge op-celtiis">Celtiis</span>
+            <span>Celtiis Cash</span>
+          </button>
+          <button class="operator-btn" data-operator="card">
+            <span class="op-badge op-card">Carte</span>
+            <span>Carte / Passerelle</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-section">
+        <a href="#" id="payment-redirect-btn" class="btn btn-accent btn-block btn-lg" target="_blank" rel="noopener noreferrer">Payer maintenant (Redirection sécurisée)</a>
+        <p class="modal-hint">Configurez <code>PAYMENT_REDIRECT_URL</code> dans <code>script.js</code> pour activer la redirection FedaPay / Kkiapay / MTN MoMo.</p>
+      </div>
+
+      <div class="modal-section transfer-guide">
+        <p class="modal-label">Ou transfert direct en 3 étapes</p>
+        <ol class="steps-list">
+          <li><span class="step-num">1</span><span>Composez le code USSD de votre opérateur ou ouvrez votre app Mobile Money.</span></li>
+          <li><span class="step-num">2</span><span>Envoyez votre don au <strong>01 43 85 42 28</strong>.</span></li>
+          <li><span class="step-num">3</span><span>Confirmez votre transfert pour que nous puissions vous remercier.</span></li>
+        </ol>
+        <div class="transfer-actions">
+          <a href="tel:*880#" class="btn btn-ghost" id="ussd-btn">Lancer USSD (mobile)</a>
+          <a href="#" id="whatsapp-confirm-btn" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">Confirmer mon transfert via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Story Modal -->
+  <div class="modal" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="story-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-story">
+      <button class="modal-close" data-close-modal aria-label="Fermer">&times;</button>
+      <img id="story-img" src="" alt="" class="story-modal-img">
+      <p class="eyebrow" id="story-meta"></p>
+      <h2 id="story-title"></h2>
+      <div id="story-body" class="story-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
